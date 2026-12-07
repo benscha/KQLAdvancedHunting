@@ -107,4 +107,5 @@ DeviceEvents
 	RpcInterfaceUuid, RpcOpNum,
 	HasNtlmAuth, LocalProcesses,
 	OccurrenceCount, FirstSeen, LastSeen, ActivityDurationMin
-| order by RiskScore desc, OccurrenceCount asc```
+| order by RiskScore desc, OccurrenceCount asc
+```
