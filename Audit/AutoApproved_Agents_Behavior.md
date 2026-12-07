@@ -327,4 +327,4 @@ Hits
 | sort by Rank asc, SessionScore desc, Timestamp desc
 | project Timestamp, Severity, Score, SeenByUser, TopCategory, Categories, KillChain, AgentYolo, DeviceName, AccountName,
 	ExecutedCommand, Shape, ParentProcess, ParentCommandLine
-	```
+```
