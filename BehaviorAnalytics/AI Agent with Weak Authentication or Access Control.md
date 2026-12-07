@@ -36,4 +36,5 @@ AIAgentsInfo
           AccessControlPolicy, 
           AccessCapabilities, 
           AgentStatus
-| extend HostCustomEntity = LastModifiedByUpn```
+| extend HostCustomEntity = LastModifiedByUpn
+```
