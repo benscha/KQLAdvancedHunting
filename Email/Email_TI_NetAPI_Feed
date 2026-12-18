@@ -1,0 +1,6 @@
+//NetAPI compromised domains hits in EmailUrlInfo (replaces the ThreatFox hostfile, which answers HTTP 410)
+let NetAPIDomains = externaldata (UrlDomain: string) ['https://netapi.com/api2/netapi-compromised-domains.txt'] with (format='txt')
+| where UrlDomain !startswith "#";
+EmailUrlInfo
+| join kind=inner NetAPIDomains on UrlDomain
+| join EmailEvents on NetworkMessageId

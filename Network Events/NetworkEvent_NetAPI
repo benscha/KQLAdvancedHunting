@@ -1,0 +1,6 @@
+//NetAPI compromised domains hits in DeviceNetworkEvents (replaces the ThreatFox hostfile, which answers HTTP 410)
+let NetAPIDomains = externaldata (Domain: string) ['https://netapi.com/api2/netapi-compromised-domains.txt'] with (format='txt')
+| where Domain !startswith "#";
+DeviceNetworkEvents
+| where RemoteIPType == "Public"
+| join kind=inner NetAPIDomains on $left.RemoteUrl == $right.Domain
